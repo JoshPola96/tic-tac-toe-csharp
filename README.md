@@ -32,4 +32,4 @@ This is a basic console-based Tic-Tac-Toe game implemented in C# as a practice w
 
 ## Contact
 
-For questions or feedback, please contact me at [josh19peter96@gmail.com](mailto:josh19peter9696@gmail.com).
+For questions or feedback, please contact me at [josh19peter96@gmail.com](mailto:josh19peter96@gmail.com).
